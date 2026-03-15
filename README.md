@@ -1,6 +1,6 @@
 # Olá, eu sou Adrielle 👋
 
-**Estudante de Desenvolvimento de Sistemas | Futura desenvolvedora de software automotivo | Python, Java, C e C++**
+**Estudante de Desenvolvimento de Sistemas | Futura desenvolvedora de software automotivo | Python, HTML, CSS, Java, C e C++**
 
 ---
 
@@ -20,8 +20,11 @@ Meu objetivo é trabalhar com **software para carros elétricos e sistemas intel
 <img align="center" alt="Python" height="40" width="40"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
 
-<img align="center" alt="Java" height="40" width="40"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+<img align="center" alt="HTML" height="40" width="40" 
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"> 
+
+<img align="center" alt="CSS" height="40" width="40" 
+src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> 
 
 <img align="center" alt="C" height="40" width="40"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
